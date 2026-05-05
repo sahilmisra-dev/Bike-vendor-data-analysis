@@ -1,5 +1,5 @@
 # Bike-vendor-data-analysis
-In this project i make insight of vendor which conclude that-
+In this excel project i make insight of vendor which conclude that-
 
 Out of 6 years ,the best average profit of the year was 2012.
 
